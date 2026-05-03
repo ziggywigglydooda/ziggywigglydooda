@@ -1,4 +1,4 @@
-## Hi there 👋
+## hi :3
 
 <!--
 **ziggywigglydooda/ziggywigglydooda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,5 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+https://tr.ee/nOMwlv
+t'ik t'ak top 3 seo taiji songs oat
